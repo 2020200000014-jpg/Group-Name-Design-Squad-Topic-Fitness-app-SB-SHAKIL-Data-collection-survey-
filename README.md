@@ -1,0 +1,2 @@
+# Group-Name-Design-Squad-Topic-Fitness-app-SB-SHAKIL-Data-collection-survey-
+Group Name: Design Squad Topic: Fitness  Mentor: Joinal Abedin Nishad sir  Team Members &amp; Work  * DILRUBA NISU     – Team lead &amp; coordination  * ARFA ALI               – Research &amp; content support  * MANHA AKTER    – User insights &amp; analysis  * SB SHAKIL            – Data collection &amp; survey  * TRISHAD               – Design &amp; presentation
